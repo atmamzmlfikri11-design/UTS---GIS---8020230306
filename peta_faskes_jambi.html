@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7a0a920a7dc476f6d8808e9b91c3f135 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7a0a920a7dc476f6d8808e9b91c3f135" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7a0a920a7dc476f6d8808e9b91c3f135 = L.map(
+                "map_7a0a920a7dc476f6d8808e9b91c3f135",
+                {
+                    center: [-1.6116, 103.6131],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_848ba17aa69825c7d5f24e36ad49c691 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_848ba17aa69825c7d5f24e36ad49c691.addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var marker_c0b03db497b6a5b591b677bd39e18402 = L.marker(
+                [-1.5952, 103.6151],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_ce319ea73ed8719e0333d79a77f33ce6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "hospital-o",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f484619596bab9eabb9bc048737632db = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a3c16b7d114e9aa34e952599549b3c4e = $(`<div id="html_a3c16b7d114e9aa34e952599549b3c4e" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">RSUD Raden Mattaher</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> RS</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Letjen Suprapto No.31</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> (0741) 61692</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 24 Jam</p>     </div>     </div>`)[0];
+                popup_f484619596bab9eabb9bc048737632db.setContent(html_a3c16b7d114e9aa34e952599549b3c4e);
+            
+        
+
+        marker_c0b03db497b6a5b591b677bd39e18402.bindPopup(popup_f484619596bab9eabb9bc048737632db)
+        ;
+
+        
+    
+    
+                marker_c0b03db497b6a5b591b677bd39e18402.setIcon(icon_ce319ea73ed8719e0333d79a77f33ce6);
+            
+    
+            var marker_6c9d42d201b0271cbdecf483a234844e = L.marker(
+                [-1.6176, 103.6214],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_61af6b811fff1a52247c875f93964097 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "hospital-o",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_37c6669be8af90f0c7a1ebd10cc612a3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ea2555c212c77d3e204931c9f78d382f = $(`<div id="html_ea2555c212c77d3e204931c9f78d382f" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Siloam Hospitals Jambi</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> RS</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Soekarno-Hatta No.23</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> (0741) 5919000</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 24 Jam</p>     </div>     </div>`)[0];
+                popup_37c6669be8af90f0c7a1ebd10cc612a3.setContent(html_ea2555c212c77d3e204931c9f78d382f);
+            
+        
+
+        marker_6c9d42d201b0271cbdecf483a234844e.bindPopup(popup_37c6669be8af90f0c7a1ebd10cc612a3)
+        ;
+
+        
+    
+    
+                marker_6c9d42d201b0271cbdecf483a234844e.setIcon(icon_61af6b811fff1a52247c875f93964097);
+            
+    
+            var marker_214289ec391208878b805f23603cfbeb = L.marker(
+                [-1.6041, 103.6053],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_22d843e152528c95535163f547f2da75 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "hospital-o",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c1bff838145522a60d66c3cc28dfc6e0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9293de52b6769b3db0027659160449c5 = $(`<div id="html_9293de52b6769b3db0027659160449c5" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">RS Bhayangkara Jambi</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> RS</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Raden Mattaher No.3</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> (0741) 23246</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 24 Jam</p>     </div>     </div>`)[0];
+                popup_c1bff838145522a60d66c3cc28dfc6e0.setContent(html_9293de52b6769b3db0027659160449c5);
+            
+        
+
+        marker_214289ec391208878b805f23603cfbeb.bindPopup(popup_c1bff838145522a60d66c3cc28dfc6e0)
+        ;
+
+        
+    
+    
+                marker_214289ec391208878b805f23603cfbeb.setIcon(icon_22d843e152528c95535163f547f2da75);
+            
+    
+            var marker_aec17b8b9c54e060668a63c8e1e54197 = L.marker(
+                [-1.6153, 103.5932],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_439e53fa6e12843fbf088392487f9c2d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "hospital-o",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7e2133146b97107802106b1772bac119 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_54c4786d078a072fa8503ff0cbb70d0f = $(`<div id="html_54c4786d078a072fa8503ff0cbb70d0f" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">RS Kambang</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> RS</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Kolonel Amir Hamzah No.53</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> (0741) 61714</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 24 Jam</p>     </div>     </div>`)[0];
+                popup_7e2133146b97107802106b1772bac119.setContent(html_54c4786d078a072fa8503ff0cbb70d0f);
+            
+        
+
+        marker_aec17b8b9c54e060668a63c8e1e54197.bindPopup(popup_7e2133146b97107802106b1772bac119)
+        ;
+
+        
+    
+    
+                marker_aec17b8b9c54e060668a63c8e1e54197.setIcon(icon_439e53fa6e12843fbf088392487f9c2d);
+            
+    
+            var marker_3da0026f1e205c2e5dc1cbb26829c9aa = L.marker(
+                [-1.6198, 103.5985],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_f568dd14d41736e4a2a88b88cf4b0201 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "hospital-o",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7792ffdd3b0d0803295cd61f59755952 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0c4d61fd98562682d58d40e5336bc0ea = $(`<div id="html_0c4d61fd98562682d58d40e5336bc0ea" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">RS Islam Arafah</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> RS</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Mpu Gandring No.1</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> (0741) 667655</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 24 Jam</p>     </div>     </div>`)[0];
+                popup_7792ffdd3b0d0803295cd61f59755952.setContent(html_0c4d61fd98562682d58d40e5336bc0ea);
+            
+        
+
+        marker_3da0026f1e205c2e5dc1cbb26829c9aa.bindPopup(popup_7792ffdd3b0d0803295cd61f59755952)
+        ;
+
+        
+    
+    
+                marker_3da0026f1e205c2e5dc1cbb26829c9aa.setIcon(icon_f568dd14d41736e4a2a88b88cf4b0201);
+            
+    
+            var marker_282f5f6175456da90e0844e395810784 = L.marker(
+                [-1.5962, 103.6278],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_ad5705dedb87d19662c20ff36bd59231 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f976bf7084f93dac8c2dd614c1dc7327 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a84ffb5805ef896c03d3565622ea1394 = $(`<div id="html_a84ffb5805ef896c03d3565622ea1394" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Puskesmas Talang Banjar</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> Puskesmas</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Budiman, Jambi Timur</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> -</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 07:30 - 14:00</p>     </div>     </div>`)[0];
+                popup_f976bf7084f93dac8c2dd614c1dc7327.setContent(html_a84ffb5805ef896c03d3565622ea1394);
+            
+        
+
+        marker_282f5f6175456da90e0844e395810784.bindPopup(popup_f976bf7084f93dac8c2dd614c1dc7327)
+        ;
+
+        
+    
+    
+                marker_282f5f6175456da90e0844e395810784.setIcon(icon_ad5705dedb87d19662c20ff36bd59231);
+            
+    
+            var marker_e6112975c5e6399e7a1c289027c76a8b = L.marker(
+                [-1.6315, 103.6534],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_7016d1bcfe120ee3dc6316a205de9a39 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1a7a26552719ebcbfae91e9296301859 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f0051b1e44f8947894b86a029b6cd2e6 = $(`<div id="html_f0051b1e44f8947894b86a029b6cd2e6" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Puskesmas Paal Merah I</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> Puskesmas</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Sutan Syahrir</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> -</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 07:30 - 14:00</p>     </div>     </div>`)[0];
+                popup_1a7a26552719ebcbfae91e9296301859.setContent(html_f0051b1e44f8947894b86a029b6cd2e6);
+            
+        
+
+        marker_e6112975c5e6399e7a1c289027c76a8b.bindPopup(popup_1a7a26552719ebcbfae91e9296301859)
+        ;
+
+        
+    
+    
+                marker_e6112975c5e6399e7a1c289027c76a8b.setIcon(icon_7016d1bcfe120ee3dc6316a205de9a39);
+            
+    
+            var marker_155d564bb4f849d9cdeb9d8cddb11d4d = L.marker(
+                [-1.611, 103.6235],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_b3b1957206f6c2104e7a0aa82f37eca6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0d118279272f6f90f0f21beac1e05260 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a6d4d45042b8767a0d01340b8b5d49e5 = $(`<div id="html_a6d4d45042b8767a0d01340b8b5d49e5" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Puskesmas Pakuan Baru</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> Puskesmas</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Jend. Sudirman</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> -</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 07:30 - 14:00</p>     </div>     </div>`)[0];
+                popup_0d118279272f6f90f0f21beac1e05260.setContent(html_a6d4d45042b8767a0d01340b8b5d49e5);
+            
+        
+
+        marker_155d564bb4f849d9cdeb9d8cddb11d4d.bindPopup(popup_0d118279272f6f90f0f21beac1e05260)
+        ;
+
+        
+    
+    
+                marker_155d564bb4f849d9cdeb9d8cddb11d4d.setIcon(icon_b3b1957206f6c2104e7a0aa82f37eca6);
+            
+    
+            var marker_00997064ac0ad82d709d26ebeeaf6838 = L.marker(
+                [-1.6211, 103.6041],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_387f948d665306117806acab57b28b9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_340e2bc4a2fe920691427f05c4dcb3e1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_00f0bf8abb32c08e715a7b36bc7d7e3f = $(`<div id="html_00f0bf8abb32c08e715a7b36bc7d7e3f" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Puskesmas Simpang Kawat</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> Puskesmas</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. H. Ibrahim</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> -</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 07:30 - 14:00</p>     </div>     </div>`)[0];
+                popup_340e2bc4a2fe920691427f05c4dcb3e1.setContent(html_00f0bf8abb32c08e715a7b36bc7d7e3f);
+            
+        
+
+        marker_00997064ac0ad82d709d26ebeeaf6838.bindPopup(popup_340e2bc4a2fe920691427f05c4dcb3e1)
+        ;
+
+        
+    
+    
+                marker_00997064ac0ad82d709d26ebeeaf6838.setIcon(icon_387f948d665306117806acab57b28b9d);
+            
+    
+            var marker_11b62168a75c8c83fbabe704c6fbd546 = L.marker(
+                [-1.5833, 103.5939],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_6104bac47956fb9d542e37f2e7f1b33e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e6892638cc39b8a165906d5d20b4489b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_69bcf280569d9ecb9d5de8d952d8b3f4 = $(`<div id="html_69bcf280569d9ecb9d5de8d952d8b3f4" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Puskesmas Putri Ayu</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> Puskesmas</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Sultan Agung</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> -</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 07:30 - 14:00</p>     </div>     </div>`)[0];
+                popup_e6892638cc39b8a165906d5d20b4489b.setContent(html_69bcf280569d9ecb9d5de8d952d8b3f4);
+            
+        
+
+        marker_11b62168a75c8c83fbabe704c6fbd546.bindPopup(popup_e6892638cc39b8a165906d5d20b4489b)
+        ;
+
+        
+    
+    
+                marker_11b62168a75c8c83fbabe704c6fbd546.setIcon(icon_6104bac47956fb9d542e37f2e7f1b33e);
+            
+    
+            var marker_2995ae49aec31fa5150838dd58a5b4bc = L.marker(
+                [-1.6202, 103.6062],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_5507ec6069b9e0ba3e9ff903f6db8f23 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0c7eb987841f27b31a3c12ced392f561 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0a0aed0e850eff1e5d2587a793415e47 = $(`<div id="html_0a0aed0e850eff1e5d2587a793415e47" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Klinik Kimia Farma Simpang Kawat</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> Klinik</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Hos. Cokroaminoto</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> (0741) 445331</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 08:00 - 22:00</p>     </div>     </div>`)[0];
+                popup_0c7eb987841f27b31a3c12ced392f561.setContent(html_0a0aed0e850eff1e5d2587a793415e47);
+            
+        
+
+        marker_2995ae49aec31fa5150838dd58a5b4bc.bindPopup(popup_0c7eb987841f27b31a3c12ced392f561)
+        ;
+
+        
+    
+    
+                marker_2995ae49aec31fa5150838dd58a5b4bc.setIcon(icon_5507ec6069b9e0ba3e9ff903f6db8f23);
+            
+    
+            var marker_603ed6fb816325d211481d75ed5e7313 = L.marker(
+                [-1.6015, 103.612],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_b8935f7548fc8683280668f2fc50c329 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6e63705469cc77620043dcbd5712597a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c1a7cda77fc8afc9e0772e22db39c875 = $(`<div id="html_c1a7cda77fc8afc9e0772e22db39c875" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Klinik Medika</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> Klinik</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Gatot Subroto</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> -</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 08:00 - 21:00</p>     </div>     </div>`)[0];
+                popup_6e63705469cc77620043dcbd5712597a.setContent(html_c1a7cda77fc8afc9e0772e22db39c875);
+            
+        
+
+        marker_603ed6fb816325d211481d75ed5e7313.bindPopup(popup_6e63705469cc77620043dcbd5712597a)
+        ;
+
+        
+    
+    
+                marker_603ed6fb816325d211481d75ed5e7313.setIcon(icon_b8935f7548fc8683280668f2fc50c329);
+            
+    
+            var marker_af7973e53f1531cf1d567b8871125e8e = L.marker(
+                [-1.6105, 103.601],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_6732df7d89aaf06d322854d2768a1522 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2e444ac8264d23496b08983efef551d1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a0138507866aa8d59450161aeeab9d2d = $(`<div id="html_a0138507866aa8d59450161aeeab9d2d" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Klinik Baiturrahim</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> Klinik</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Prof. Dr. Sri Soedewi</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> -</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 07:00 - 22:00</p>     </div>     </div>`)[0];
+                popup_2e444ac8264d23496b08983efef551d1.setContent(html_a0138507866aa8d59450161aeeab9d2d);
+            
+        
+
+        marker_af7973e53f1531cf1d567b8871125e8e.bindPopup(popup_2e444ac8264d23496b08983efef551d1)
+        ;
+
+        
+    
+    
+                marker_af7973e53f1531cf1d567b8871125e8e.setIcon(icon_6732df7d89aaf06d322854d2768a1522);
+            
+    
+            var marker_8b29388bd9bfd95760eee258427ddb54 = L.marker(
+                [-1.592, 103.6205],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_2bb52dd972df98cb9b56a945411deedc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2ed5bf94671eee432187472b4c86f2ec = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f1d0ba4c2c69db5991844eeb0685aea5 = $(`<div id="html_f1d0ba4c2c69db5991844eeb0685aea5" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Klinik Budi Mulia</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> Klinik</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Orang Kayo Hitam</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> -</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 08:00 - 20:00</p>     </div>     </div>`)[0];
+                popup_2ed5bf94671eee432187472b4c86f2ec.setContent(html_f1d0ba4c2c69db5991844eeb0685aea5);
+            
+        
+
+        marker_8b29388bd9bfd95760eee258427ddb54.bindPopup(popup_2ed5bf94671eee432187472b4c86f2ec)
+        ;
+
+        
+    
+    
+                marker_8b29388bd9bfd95760eee258427ddb54.setIcon(icon_2bb52dd972df98cb9b56a945411deedc);
+            
+    
+            var marker_27a50d987207053d416713b06a9e7bfd = L.marker(
+                [-1.628, 103.639],
+                {
+}
+            ).addTo(map_7a0a920a7dc476f6d8808e9b91c3f135);
+        
+    
+            var icon_fc5def38ea52849bbb94906c7cf938be = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_786607984f61b5eae675d3f6f012df03 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_70613e8528d86428dc4b15b85419049b = $(`<div id="html_70613e8528d86428dc4b15b85419049b" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 200px;">         <h4 style="margin: 0 0 5px 0; color: #333;">Klinik Jambi Medika</h4>         <p style="margin: 0; font-size: 12px;"><b>Tipe:</b> Klinik</p>         <p style="margin: 5px 0 0 0; font-size: 12px;"><b>Alamat:</b> Jl. Lingkar Selatan</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Telp:</b> -</p>         <p style="margin: 3px 0 0 0; font-size: 12px;"><b>Jam Buka:</b> 08:00 - 21:00</p>     </div>     </div>`)[0];
+                popup_786607984f61b5eae675d3f6f012df03.setContent(html_70613e8528d86428dc4b15b85419049b);
+            
+        
+
+        marker_27a50d987207053d416713b06a9e7bfd.bindPopup(popup_786607984f61b5eae675d3f6f012df03)
+        ;
+
+        
+    
+    
+                marker_27a50d987207053d416713b06a9e7bfd.setIcon(icon_fc5def38ea52849bbb94906c7cf938be);
+            
+</script>
+</html>
